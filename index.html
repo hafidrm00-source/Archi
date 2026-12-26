@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Plan d’une amitié</title>
+<meta name="claude:search" content="Une lettre d’amitié présentée comme un plan d’architecte sur papier bleu. Un bâtiment se dessine trait par trait, puis on déroule le plan pour lire la lettre, des fondations jusqu’au panneau de chantier.">
+<link href="https://fonts.googleapis.com/css2?family=Architects+Daughter&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);--bg:#15508a;--ink:#f1f7ff;--line:#a9cbee;--grid:rgba(255,255,255,.08);--sign:#ffd34d;--signink:#14263a}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b2a4c;--ink:#e4efff;--line:#7fa9d6;--grid:rgba(255,255,255,.06)}}
+:root[data-theme="dark"]{--bg:#0b2a4c;--ink:#e4efff;--line:#7fa9d6;--grid:rgba(255,255,255,.06)}
+*{box-sizing:border-box;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:24px 24px;color:var(--ink);font:1.08rem/1.75 Jost,system-ui,sans-serif;padding:0 20px}
+main{max-width:34rem;margin:0 auto}
+h1,h2,button,dl{font-family:"Architects Daughter",cursive;font-weight:400}
+.cover{min-height:88vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:20px;padding:32px 0}
+h1{font-size:clamp(2.2rem,11vw,3.4rem);line-height:1.15}
+svg{width:100%;max-width:340px;fill:none;stroke:var(--ink);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+svg path{stroke-dasharray:1;stroke-dashoffset:1;animation:trace 1.2s ease forwards}
+svg .c{stroke:var(--line);stroke-width:1}
+@keyframes trace{to{stroke-dashoffset:0}}
+button{font-size:1.25rem;color:var(--bg);background:var(--ink);border:0;padding:12px 26px;cursor:pointer;box-shadow:5px 5px 0 var(--line)}
+button:focus-visible{outline:3px solid var(--sign);outline-offset:4px}
+#lettre{border:2px solid var(--line);outline:1px solid var(--line);outline-offset:5px;padding:8px 18px 24px;margin:8px 0 48px;background:var(--bg)}
+#lettre.open{animation:roll 1.4s ease}
+@keyframes roll{from{clip-path:inset(0 0 100% 0)}to{clip-path:inset(0 0 -2% 0)}}
+h2{display:flex;align-items:center;gap:10px;font-size:1.25rem;color:var(--line);margin:30px 0 10px;text-align:center}
+h2::before,h2::after{content:"";flex:1;min-width:14px;height:13px;background:linear-gradient(currentColor,currentColor) center/100% 1px no-repeat}
+h2::before{border-left:2px solid}
+h2::after{border-right:2px solid}
+.panneau{background:var(--sign);color:var(--signink);border:10px solid;border-image:repeating-linear-gradient(45deg,#14263a 0 10px,#ffd34d 10px 20px) 10;text-align:center;padding:16px;font-size:1.2rem;font-weight:500}
+dl{display:grid;grid-template-columns:auto 1fr;border:1px solid var(--line);margin-top:32px;font-size:.95rem}
+dt,dd{border:1px solid var(--line);padding:5px 10px}
+dt{color:var(--line)}
+@media (prefers-reduced-motion:reduce){svg path{animation:none;stroke-dashoffset:0}#lettre.open{animation:none}}
+</style>
+</head>
+<body>
+<main>
+<section class="cover">
+<h1>Plan d’une amitié</h1>
+<svg viewBox="0 0 320 250" role="img" aria-label="Dessin d’architecte d’une maison">
+<path pathLength="1" d="M10 215H310"/>
+<path class="c" pathLength="1" d="M20 228l12-13M55 228l12-13M90 228l12-13M125 228l12-13M160 228l12-13M195 228l12-13M230 228l12-13M265 228l12-13"/>
+<path pathLength="1" style="animation-delay:.5s" d="M55 215V105H265V215"/>
+<path pathLength="1" style="animation-delay:1.2s" d="M38 112L160 30L282 112"/>
+<path pathLength="1" style="animation-delay:1.9s" d="M137 215V155Q160 132 183 155V215"/>
+<path pathLength="1" style="animation-delay:2.4s" d="M76 130h38v34H76zM95 130v34M76 147h38M206 130h38v34h-38zM225 130v34M206 147h38"/>
+<path pathLength="1" style="animation-delay:2.9s" d="M160 61a14 14 0 1 0 .1 0M160 61v28M146 75h28"/>
+<path class="c" pathLength="1" style="animation-delay:3.3s" d="M55 242H265M55 236v12M265 236v12M300 30V215M294 30h12M294 215h12"/>
+</svg>
+<p>Une lettre construite spécialement pour toi.</p>
+<button id="btn" type="button">Dérouler le plan</button>
+</section>
+
+<article id="lettre" hidden>
+<h2>Les fondations</h2>
+<p>J'en suis sûr que ma lettre va être la meilleure 🙄, je l'espère. T'es vraiment une personne géniale et je suis super content de t'avoir connue. Merci pour tous les moments qu'on a passés ensemble, que ça soit les moments où on rigolait et tout ou les moments où on souffrait à cause des examens et du maaaaatttthhhh 😂.</p>
+<h2>Les murs porteurs</h2>
+<p>Je crois en toi, je crois que tu as toutes les capacités pour comprendre, assimiler et même avoir la note complète en maths. Il faut juste que tu n'abandonnes pas et que tu ne perdes pas espoir à cause d'une note d'examen (et que tu ne déprimes pas 😂🤦‍♂️), car tu es capable de faire tellement de choses.</p>
+<h2>La vue sur l’avenir</h2>
+<p>Je te souhaite plein de bonheur et de réussite pour la suite.</p>
+<h2>La charpente</h2>
+<p>Merci pour tous les moments où tu m'as encouragé à me relever après les déceptions et la perte de motivation. Merci d'être une bonne amie.</p>
+<h2>Les travaux à prévoir</h2>
+<p>Reprends ton sport w khtik mel maths 😂, jrgl faut travailler sur les deux pour atteindre tes buts inshalah.</p>
+<h2>Panneau de chantier</h2>
+<p class="panneau">Attention teblokini ki tro7i🤡</p>
+<dl>
+<dt>Projet</dt><dd>Ta réussite</dd>
+<dt>Matériaux</dt><dd>Courage, sport et un peu de maths</dd>
+<dt>État</dt><dd>En construction</dd>
+<dt>Date</dt><dd>26 décembre 2026</dd>
+</dl>
+</article>
+</main>
+<script>
+var b=document.getElementById('btn'),l=document.getElementById('lettre');
+b.addEventListener('click',function(){
+  l.hidden=false;l.classList.add('open');
+  l.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+});
+</script>
+</body>
+</html>
